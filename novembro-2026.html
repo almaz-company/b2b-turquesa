@@ -557,6 +557,9 @@
 
 <style>
   /* ===== cards com mais vida ===== */
+  #site .tiles{grid-template-columns:repeat(2,minmax(0,380px)) !important; justify-content:center}
+  #site .notes{background:transparent !important; border:0 !important; gap:14px !important}
+  @media (max-width:680px){ #site .tiles{grid-template-columns:1fr !important} }
   .delta{display:inline-flex; align-items:center; gap:5px; margin-top:8px; padding:3px 9px 3px 6px; border-radius:999px;
     font-size:12px; font-weight:600; letter-spacing:.02em; text-transform:none}
   .delta svg{width:11px; height:11px}

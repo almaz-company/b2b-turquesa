@@ -589,7 +589,7 @@
   .tiles .tile, .steps .step, .notes .note, .personas .persona{filter:blur(6px)}
   .tiles.in .tile, .steps.in .step, .notes.in .note, .personas.in .persona{filter:none}
   /* rótulo dourado vira pílula */
-  .step > p:first-child{display:inline-block; padding:4px 10px; border-radius:999px; margin-bottom:10px !important;
+  .step > p:first-of-type:not(:last-child){display:inline-block; padding:4px 10px; border-radius:999px; margin-bottom:10px !important;
     background:color-mix(in srgb, var(--gold) 12%, transparent); border:1px solid color-mix(in srgb, var(--gold) 28%, transparent)}
   .persona .pk{display:inline-block; padding:4px 10px; border-radius:999px; background:color-mix(in srgb, var(--teal) 14%, transparent)}
   /* brilho que segue o mouse */
